@@ -27,16 +27,16 @@ class StudentProfile {
 }
 
 const defaultStudentProfile = StudentProfile(
-  fullName: 'Your Full Name',
-  matricNumber: 'TAU/SEN/00/0000',
+  fullName: 'Joshua Olasubomi Adeosun',
+  matricNumber: '24/10MSS068',
   department: 'Software Engineering',
   faculty: 'Faculty of Computing & Applied Sciences',
   level: '300 Level',
   bio:
       'Software Engineering undergraduate at Thomas Adewumi University focused on mobile development, clean architecture, and solving everyday problems with software.',
-  email: 'student@tau.edu.ng',
-  phone: '+234 800 000 0000',
-  githubHandle: '@your-github',
-  initials: 'SE',
+  email: 'adeosun.joshua@st.tau.edu.ng',
+  phone: '08078300800',
+  githubHandle: 'https://github.com/AJ-dotcom97',
+  initials: 'JA',
   interests: ['Flutter', 'Dart', 'UI Design', 'Algorithms'],
 );
