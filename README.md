@@ -1,7 +1,7 @@
 # TAU-CSC 307 Holiday Practical Assignment
 
-- **Full Name:** Your Full Name
-- **Matric Number:** Your Matric No.
+- **Full Name:** Joshua Olasubomi Adeosun
+- **Matric Number:** 24/10MSS068
 - **Department:** Software Engineering
 - **Flutter Version:** 3.50.1 (Dart 3.14.0, stable channel)
 
