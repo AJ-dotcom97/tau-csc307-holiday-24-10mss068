@@ -33,20 +33,27 @@ class ProfileHeader extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Row(
-                      children: [
-                        Icon(Icons.school_rounded, size: 18, color: scheme.onPrimary),
-                        const SizedBox(width: 8),
-                        Text(
-                          'THOMAS ADEWUMI UNIVERSITY',
-                          style: theme.textTheme.labelSmall?.copyWith(
-                            color: scheme.onPrimary.withValues(alpha: 0.9),
-                            fontWeight: FontWeight.w600,
-                            letterSpacing: 0.8,
+                    Expanded(
+                      child: Row(
+                        children: [
+                          Icon(Icons.school_rounded, size: 18, color: scheme.onPrimary),
+                          const SizedBox(width: 8),
+                          Flexible(
+                            child: Text(
+                              'THOMAS ADEWUMI UNIVERSITY',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: theme.textTheme.labelSmall?.copyWith(
+                                color: scheme.onPrimary.withValues(alpha: 0.9),
+                                fontWeight: FontWeight.w600,
+                                letterSpacing: 0.8,
+                              ),
+                            ),
                           ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
+                    const SizedBox(width: 8),
                     Container(
                       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                       decoration: BoxDecoration(
